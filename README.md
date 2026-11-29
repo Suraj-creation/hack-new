@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="SAHAYOG Village Sathi Prototype project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Village employment helpdesk with two linked voice tokens" width="220">
 </p>
 
 <h1 align="center">SAHAYOG Village Sathi Prototype</h1>
